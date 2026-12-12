@@ -3,7 +3,6 @@
 #include "patterns/patterns.h"
 #include "history/history.h"
 #include "ui/ui.h"
-#include <ncurses.h>
 #include <locale.h>
 
 

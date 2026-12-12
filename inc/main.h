@@ -1,6 +1,10 @@
 #ifndef MAIN_H
 #define MAIN_H
 
+#include <stdio.h>
+#include <stdbool.h>
+#include <string.h>
+#include <ncurses.h>
 
 #define ROWS 25
 #define COLS 50
