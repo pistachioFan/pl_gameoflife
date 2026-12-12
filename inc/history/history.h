@@ -1,8 +1,6 @@
 #ifndef HISTORY_H
 #define HISTORY_H
 
-#include <stdbool.h>
-#include <string.h>
 #include "main.h"
 
 typedef struct {
