@@ -19,7 +19,7 @@ int main(void) {
     init_rule_b3s23(&rule);
     history_init(&hist);
 
-    load_preset_gun(&current_grid);
+    load_pattern_file(&current_grid, "pattern.txt"); // знаю, не стоит так менять что то в коде
     calc_initial_stats(&current_grid, &current_stats);
     history_push(&hist, &current_grid, &current_stats);
 
